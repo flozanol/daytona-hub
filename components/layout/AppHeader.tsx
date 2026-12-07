@@ -39,7 +39,7 @@ export function AppHeader({ user }: AppHeaderProps) {
         {/* Logo + Brand */}
         <div className="flex items-center gap-3 shrink-0">
           <img
-            src="https://grupodaytona.com/_next/image?url=https%3A%2F%2Fapi.grupodaytona.com%2Ffiles%2Fimages%2Ffull-xzLxpZqXUE-1728519042236.png&w=384&q=75"
+            src="/logo58años.png"
             alt="Daytona"
             className="w-24 shrink-0"
           />
