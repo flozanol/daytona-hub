@@ -16,7 +16,7 @@ export default function LoginPage() {
         <div className="bg-black rounded-2xl shadow-xl p-8">
           <div className="flex flex-col items-center mb-8">
             <img
-              src="https://grupodaytona.com/_next/image?url=https%3A%2F%2Fapi.grupodaytona.com%2Ffiles%2Fimages%2Ffull-xzLxpZqXUE-1728519042236.png&w=384&q=75"
+              src="/logo58años.png"
               alt="Grupo Daytona"
               className="w-36 mb-4"
             />
